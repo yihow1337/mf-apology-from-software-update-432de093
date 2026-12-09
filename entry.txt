@@ -1,0 +1,1 @@
+Removed: offline mode. Added: Offline Mode, included with Premium. We apologize. These two lines were scheduled three releases apart.
